@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="km"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ចុះឈ្មោះរៀនអង់គ្លេស · C2-EPE Digital Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;700;900&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#081638;--blue:#0f2758;--gold:#e8c766;--gold2:#ffd75e;--ink:#0b1f4d;--bg:#f4f6fb;--ok:#2e9e5b}
+*{box-sizing:border-box;margin:0}
+body{font:400 18px/1.7 'Noto Sans Khmer',Poppins,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3{font-weight:900;line-height:1.4}
+.wrap{max-width:1000px;margin:auto;padding:0 20px}
+.hero{background:linear-gradient(170deg,var(--navy),var(--blue) 55%,#1b4aa0);color:#fff;padding:56px 0 70px;text-align:center}
+.brand{font:800 15px Poppins;letter-spacing:4px;color:var(--gold)}
+.hero h1{font-size:clamp(30px,6vw,52px);margin:18px 0 12px}.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p{max-width:640px;margin:0 auto 26px;color:#dbe5ff;font-size:20px}
+.btn{display:inline-block;background:var(--gold);color:var(--ink);font:900 20px 'Noto Sans Khmer';padding:16px 34px;border-radius:99px;border:0;cursor:pointer;text-decoration:none;box-shadow:0 6px 0 #9a7d2a}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #9a7d2a}
+.chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.chips span{background:#ffffff1c;border:1px solid #ffffff40;border-radius:99px;padding:6px 16px;font-size:16px}
+section{padding:54px 0}
+h2{font-size:clamp(26px,4.5vw,36px);text-align:center;margin-bottom:8px}
+.sub{text-align:center;color:#556;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:#fff;border-radius:22px;padding:24px;box-shadow:0 4px 16px #0b1f4d14}
+.card .i{font-size:38px}.card h3{font-size:21px;margin:6px 0}.card p{color:#445;font-size:17px}
+.dark{background:var(--navy);color:#fff}.dark .sub{color:#b9c7ee}
+.lv{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.lv b{font:800 22px Poppins;background:#fff;color:var(--ink);border-radius:16px;padding:14px 26px;box-shadow:0 5px 0 var(--gold)}
+.steps{counter-reset:s;display:grid;gap:14px}
+.steps div{background:#fff;border-radius:20px;padding:20px 24px 20px 78px;position:relative;box-shadow:0 4px 16px #0b1f4d14}
+.steps div:before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:var(--gold);font:800 20px Poppins;display:flex;align-items:center;justify-content:center}
+details{background:#fff;border-radius:16px;padding:16px 22px;margin-bottom:12px;box-shadow:0 3px 10px #0b1f4d12}
+summary{font-weight:700;cursor:pointer}details p{margin-top:8px;color:#445}
+form{background:#fff;border-radius:26px;padding:30px;box-shadow:0 10px 30px #0b1f4d22;max-width:640px;margin:auto;color:var(--ink)}
+label{display:block;font-weight:700;margin:14px 0 6px}
+input,select,textarea{width:100%;font:400 18px 'Noto Sans Khmer',Poppins;padding:13px 14px;border:2px solid #cfd6ea;border-radius:14px;background:#fff}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--blue)}
+.seg{display:flex;gap:10px}.seg label{flex:1;margin:0;font-weight:700}
+.seg input{display:none}.seg span{display:block;text-align:center;border:2px solid #cfd6ea;border-radius:14px;padding:12px}
+.seg input:checked+span{background:var(--blue);color:#fff;border-color:var(--blue)}
+.err{color:#c62828;font-size:15px;min-height:20px}
+#res{display:none;margin-top:20px;background:#eaf7ef;border:2px solid var(--ok);border-radius:18px;padding:20px}
+#res pre{white-space:pre-wrap;font:400 17px/1.7 'Noto Sans Khmer';background:#fff;border-radius:12px;padding:14px;margin:10px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row .btn{font-size:17px;padding:12px 22px}
+.alt{background:#fff;color:var(--ink);border:2px solid var(--gold);box-shadow:none}
+.note{font-size:14px;color:#667;margin-top:12px;text-align:center}
+footer{background:var(--navy);color:#b9c7ee;text-align:center;padding:30px 20px;font-size:15px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<header class="hero"><div class="wrap">
+<div class="brand">C2-EPE DIGITAL ACADEMY</div>
+<h1>រៀនអង់គ្លេស<br><em>ឱ្យមានវឌ្ឍនភាពពិតប្រាកដ</em></h1>
+<p>មេរៀនវីដេអូ ផតថលសិស្ស និងផតថលសម្រាប់ឪពុកម្តាយ ដើម្បីតាមដានលទ្ធផលរៀនរបស់កូនបានគ្រប់ពេល។</p>
+<a class="btn" href="#join">ចុះឈ្មោះឥឡូវនេះ 👇</a> <a class="btn alt" style="box-shadow:none" href="https://chansokkh7-spec.github.io/c2epe-portal/index.html" target="_blank" rel="noopener">📱 បើក Portal</a>
+<div class="chips"><span>🎬 មេរៀនវីដេអូ</span><span>📱 ផតថលសិស្ស</span><span>👨‍👩‍👧 ផតថលឪពុកម្តាយ</span><span>🎓 កម្រិត A1 → C2</span></div>
+</div></header>
+
+<section><div class="wrap">
+<h2>ហេតុអ្វីជ្រើសរើសយើង?</h2><p class="sub">រៀនបានទាំងនៅសាលា និងនៅផ្ទះ</p>
+<div class="grid">
+<div class="card"><div class="i">🎬</div><h3>មេរៀនវីដេអូ</h3><p>មេរៀន Grammar និង Writing តាមកម្រិត មើលម្តងទៀតបានគ្រប់ពេល។</p></div>
+<div class="card"><div class="i">📱</div><h3>ផតថលសិស្ស</h3><p>មើលកិច្ចការផ្ទះ ពិន្ទុ Quiz និងវីដេអូមេរៀនក្នុងកន្លែងតែមួយ។</p></div>
+<div class="card"><div class="i">👨‍👩‍👧</div><h3>ឪពុកម្តាយតាមដានបាន</h3><p>មើលវត្តមាន កិច្ចការផ្ទះ ពិន្ទុ Report Card ថ្លៃសិក្សា និងសារជាមួយគ្រូ។</p></div>
+<div class="card"><div class="i">🧭</div><h3>រៀនតាមកម្រិតរបស់អ្នក</h3><p>ចាប់ពីកម្រិតដំបូង A1 រហូតដល់ C2 ជំហានម្តងមួយៗ។</p></div>
+</div></div></section>
+
+<section class="dark"><div class="wrap">
+<h2>កម្រិតសិក្សា</h2><p class="sub">មិនប្រាកដថាកម្រិតណា? ប្រាប់យើង គ្រូនឹងជួយវាយតម្លៃ</p>
+<div class="lv"><b>A1</b><b>A2</b><b>B1</b><b>B2</b><b>C1</b><b>C2</b></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>ចុះឈ្មោះបានយ៉ាងដូចម្តេច?</h2><p class="sub">៣ ជំហានងាយៗ</p>
+<div class="steps">
+<div><b>បំពេញទម្រង់ខាងក្រោម</b><br>ឈ្មោះ លេខទូរស័ព្ទ និងកម្រិតដែលចង់រៀន</div>
+<div><b>ផ្ញើសារមកសាលា</b><br>ចុចប៊ូតុងផ្ញើ ឬចម្លងសារ ដើម្បីផ្ញើតាម Telegram / Messenger</div>
+<div><b>សាលាទាក់ទងត្រឡប់</b><br>ពន្យល់កម្រិត កាលវិភាគ និងជំហានចូលរៀន</div>
+</div></div></section>
+
+<section class="dark" id="join"><div class="wrap">
+<h2>ចុះឈ្មោះសាកល្បងរៀន</h2><p class="sub">បំពេញព័ត៌មានខ្លីៗ យើងនឹងទាក់ទងអ្នកវិញ</p>
+<form id="f" novalidate>
+<label>តើអ្នកជានរណា?</label>
+<div class="seg"><label><input type="radio" name="who" value="សិស្ស" checked><span>🧑‍🎓 សិស្ស</span></label><label><input type="radio" name="who" value="ឪពុកម្តាយ/អាណាព្យាបាល"><span>👨‍👩‍👧 ឪពុកម្តាយ</span></label></div>
+<label for="n">ឈ្មោះសិស្ស *</label><input id="n" autocomplete="name" placeholder="ឧ. សុខា">
+<label for="a">អាយុ (មិនបាច់ក៏បាន)</label><input id="a" inputmode="numeric" maxlength="2" placeholder="ឧ. 12">
+<label for="p">លេខទូរស័ព្ទ *</label><input id="p" type="tel" autocomplete="tel" inputmode="tel" placeholder="ឧ. 012 345 678">
+<label for="l">កម្រិតដែលចង់រៀន</label>
+<select id="l"><option>មិនដឹងកម្រិត (សូមវាយតម្លៃឱ្យ)</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option></select>
+<label for="m">សំណួរ ឬចំណាំ (មិនបាច់ក៏បាន)</label><textarea id="m" rows="2"></textarea>
+<div class="err" id="e"></div>
+<button class="btn" type="submit" style="width:100%;margin-top:6px">ផ្ញើការចុះឈ្មោះ 🚀</button>
+<div class="note">យើងប្រើព័ត៌មាននេះដើម្បីទាក់ទងអ្នកអំពីការចុះឈ្មោះតែប៉ុណ្ណោះ។</div>
+<div id="res"><b>✅ សារចុះឈ្មោះរបស់អ្នករួចរាល់!</b>
+<pre id="msg"></pre>
+<div class="row" id="acts"></div>
+<div class="note" id="hint"></div></div>
+</form>
+</div></section>
+
+<section><div class="wrap">
+<h2>សំណួរដែលសួរញឹកញាប់</h2><p class="sub">&nbsp;</p>
+<details><summary>មិនធ្លាប់រៀនអង់គ្លេសសោះ អាចចូលរៀនបានទេ?</summary><p>បាន! យើងចាប់ផ្តើមពីកម្រិត A1 ហើយគ្រូនឹងជួយវាយតម្លៃកម្រិតរបស់អ្នក។</p></details>
+<details><summary>ឪពុកម្តាយតាមដានលទ្ធផលកូនបានដោយរបៀបណា?</summary><p>តាមរយៈផតថលសម្រាប់ឪពុកម្តាយ ដែលបង្ហាញវត្តមាន កិច្ចការផ្ទះ ពិន្ទុ Report Card និងថ្លៃសិក្សា។ សាលានឹងផ្តល់លេខសម្គាល់សិស្សឱ្យ។</p></details>
+<details><summary>ត្រូវដំឡើង App ទេ?</summary><p>មិនចាំបាច់ទេ ប្រើតាមកម្មវិធីរុករក (browser) លើទូរស័ព្ទបាន។</p></details>
+<details><summary>ថ្លៃសិក្សា និងកាលវិភាគយ៉ាងដូចម្តេច?</summary><p>សូមចុះឈ្មោះខាងលើ ឬទាក់ទងសាលា ដើម្បីទទួលព័ត៌មានថ្មីបំផុត។</p></details>
+</div></section>
+
+<footer><div style="display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-bottom:12px;font-size:17px">
+<a style="color:#ffd75e" href="https://t.me/c2epedigitalacademy" target="_blank" rel="noopener">✈️ Telegram</a>
+<a style="color:#ffd75e" href="https://www.facebook.com/profile.php?id=61594069496178" target="_blank" rel="noopener">📘 Facebook</a>
+<a style="color:#ffd75e" href="https://www.tiktok.com/@c2epedigitalacademy2026" target="_blank" rel="noopener">🎵 TikTok</a>
+<a style="color:#ffd75e" href="https://chansokkh7-spec.github.io/c2epe-website/" target="_blank" rel="noopener">🌐 Website</a></div>
+© C2-EPE Digital Academy · <span id="ct"></span></footer>
+
+<script>
+// ===== កែប្រែនៅទីនេះ (ដាក់ព័ត៌មានពិតរបស់សាលា) =====
+var SCHOOL={
+  name:'C2-EPE Digital Academy',
+  phone:'',        // ឧ. '012345678' (ទុកទទេបើមិនទាន់មាន)
+  telegram:'c2epedigitalacademy',     // ឧ. 'c2epe_school' (ឈ្មោះ username គ្មាន @)
+  messenger:'61594069496178',    // ឧ. 'c2epe.academy' (ឈ្មោះ Facebook page)
+  portal:'https://chansokkh7-spec.github.io/c2epe-portal/index.html',
+  website:'https://chansokkh7-spec.github.io/c2epe-website/',
+  facebook:'https://www.facebook.com/profile.php?id=61594069496178',
+  tiktok:'https://www.tiktok.com/@c2epedigitalacademy2026',
+  endpoint:''      // (ជម្រើស) URL របស់ Google Apps Script/Webhook ដើម្បីទទួលទិន្នន័យ
+};
+// =======================================================
+var $=function(i){return document.getElementById(i)};
+$('ct').textContent=SCHOOL.phone?('ទូរស័ព្ទ '+SCHOOL.phone):'';
+$('f').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var n=$('n').value.trim(),p=$('p').value.replace(/[\s\-.]/g,''),e=$('e');
+  if(n.length<2){e.textContent='សូមបញ្ចូលឈ្មោះសិស្ស';$('n').focus();return}
+  if(!/^\+?\d{8,12}$/.test(p)){e.textContent='សូមបញ្ចូលលេខទូរស័ព្ទឱ្យត្រឹមត្រូវ (៨–១២ ខ្ទង់)';$('p').focus();return}
+  e.textContent='';
+  var who=document.querySelector('input[name=who]:checked').value;
+  var a=$('a').value.trim(),m=$('m').value.trim();
+  var text='សួស្តី '+SCHOOL.name+'\nខ្ញុំចង់ចុះឈ្មោះរៀនអង់គ្លេស\n• អ្នកផ្ញើ: '+who+'\n• ឈ្មោះសិស្ស: '+n+(a?'\n• អាយុ: '+a:'')+'\n• ទូរស័ព្ទ: '+p+'\n• កម្រិត: '+$('l').value+(m?'\n• ចំណាំ: '+m:'');
+  $('msg').textContent=text;$('res').style.display='block';
+  var acts=$('acts');acts.innerHTML='';
+  function link(t,h,cls){var x=document.createElement('a');x.className='btn '+(cls||'');x.textContent=t;x.href=h;x.target='_blank';x.rel='noopener';acts.appendChild(x)}
+  if(SCHOOL.telegram)link('✈️ ផ្ញើតាម Telegram','https://t.me/'+SCHOOL.telegram+'?text='+encodeURIComponent(text));
+  if(SCHOOL.messenger)link('💬 ផ្ញើតាម Messenger','https://m.me/'+SCHOOL.messenger);
+  if(SCHOOL.portal)link('📝 ដាក់ពាក្យផ្លូវការក្នុង Portal',SCHOOL.portal,'alt');
+  if(SCHOOL.phone)link('📞 ទូរស័ព្ទ '+SCHOOL.phone,'tel:'+SCHOOL.phone,'alt');
+  var c=document.createElement('button');c.type='button';c.className='btn alt';c.textContent='📋 ចម្លងសារ';
+  c.onclick=function(){try{navigator.clipboard.writeText(text).then(function(){c.textContent='✅ បានចម្លង'},function(){c.textContent='ជ្រើសអត្ថបទខាងលើ ហើយចម្លង'})}catch(x){c.textContent='ជ្រើសអត្ថបទខាងលើ ហើយចម្លង'}};
+  acts.appendChild(c);
+  var h=$('hint');
+  h.textContent=(SCHOOL.telegram||SCHOOL.messenger||SCHOOL.phone)?('ចុច Telegram ដើម្បីផ្ញើសារទៅសាលា (សារបញ្ចូលស្រាប់) ឬ Messenger ដោយបិទភ្ជាប់សារ'):'សូមចម្លងសារនេះ ហើយផ្ញើទៅសាលាដោយផ្ទាល់។';
+  if(SCHOOL.endpoint){try{fetch(SCHOOL.endpoint,{method:'POST',mode:'no-cors',body:JSON.stringify({who:who,name:n,age:a,phone:p,level:$('l').value,note:m,time:new Date().toISOString()})}).catch(function(){})}catch(x){}}
+  $('res').scrollIntoView({behavior:'smooth',block:'center'});
+});
+</script></body></html>
